@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTL | THE PORTAL</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background-color: #000; 
+            color: #fff; 
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        /* Background Glitch Sederhana */
+        .bg-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle, rgba(160, 32, 240, 0.15) 0%, rgba(0,0,0,1) 80%);
+            z-index: -1;
+        }
+
+        .container { padding: 20px; }
+
+        .btl-logo {
+            font-size: 5rem;
+            font-weight: 900;
+            letter-spacing: 15px;
+            color: #fff;
+            text-shadow: 0 0 20px #a020f0;
+            animation: pulse 2s infinite;
+        }
+
+        h2 {
+            font-size: 1rem;
+            letter-spacing: 5px;
+            margin-top: 20px;
+            opacity: 0.7;
+            text-transform: uppercase;
+        }
+
+        .line {
+            width: 50px;
+            height: 2px;
+            background: #a020f0;
+            margin: 20px auto;
+        }
+
+        .message {
+            font-style: italic;
+            max-width: 300px;
+            margin: 0 auto;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .cta-box {
+            margin-top: 40px;
+        }
+
+        .link-btn {
+            display: block;
+            border: 1px solid #a020f0;
+            padding: 15px;
+            margin: 10px 0;
+            text-decoration: none;
+            color: #fff;
+            font-size: 12px;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            background: rgba(160, 32, 240, 0.05);
+        }
+
+        .link-btn:hover {
+            background: #a020f0;
+            box-shadow: 0 0 20px #a020f0;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 30px;
+            width: 100%;
+            font-size: 10px;
+            letter-spacing: 2px;
+            opacity: 0.5;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <div class="container">
+        <div class="btl-logo">BTL</div>
+        <h2>The Movement</h2>
+        <div class="line"></div>
+        <p class="message">"Selamat datang di gerbang perubahan. Lo sudah satu langkah lebih dekat untuk keluar dari sistem."</p>
+
+        <div class="cta-box">
+            <a href="https://instagram.com/breakthelop2026.official" class="link-btn">FOLLOW THE FOUNDER</a>
+            <a href="https://breaktheloop-breking-new.netlify.app/" class="link-btn">ACCESS NEWSROOM</a>
+            <a href="https://wa.me/087778408323" class="link-btn">JOIN COMMUNITY</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        Rooted in GARUT
+    </div>
+
+</body>
+</html>
